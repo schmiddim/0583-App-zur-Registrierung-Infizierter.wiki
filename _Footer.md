@@ -1,1 +1,1 @@
-![]([Imgur](https://i.imgur.com/ypl4RnT.png))
+© 2020 Copyright: Jakob Rohrhirsch, Michael Schmitt, Pawel Sikora. 
